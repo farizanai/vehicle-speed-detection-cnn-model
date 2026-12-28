@@ -20,7 +20,6 @@ This is a rebuilt version of a 2021 student project written in MATLAB. The origi
 
 Four known points on the road give a matrix $H$ that turns a pixel $(x, y)$ into a road position $(X, Y)$ in meters. The speed is the median slope over all pairs of positions, so one bad box barely matters.
 
-$$
 ```math
 \begin{bmatrix} X \\ Y \\ 1 \end{bmatrix} \sim H \begin{bmatrix} x \\ y \\ 1 \end{bmatrix}
 ```
@@ -28,7 +27,6 @@ $$
 ```math
 v = 3.6 \cdot \underset{i \lt j}{\mathrm{median}} \; \frac{Y_j - Y_i}{t_j - t_i}
 ```
-$$
 
 ## Results
 
