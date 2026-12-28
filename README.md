@@ -1,10 +1,10 @@
 # Vehicle speed detection from one camera
 
-**Finds vehicles with YOLO v2, follows each one, and measures its speed in km/h**
+**Finds vehicles with Faster R-CNN MobileNetV3 in PyTorch, follows each one, and measures its speed in km/h**
 
 ![Animation: the 2021 method and the new version measuring the same simulated traffic, then the 2021 results on 101 real cars](assets/overview.gif)
 
-This is a rebuilt version of a 2021 student project written in MATLAB. The original worked well for most cars, but a few readings were far off. This version finds out why and fixes it.
+This is a rebuilt version of a 2021 student project written in MATLAB where we used YOLO v2. The original worked well for most cars, but a few readings were far off. This version finds out why and fixes it.
 
 ## What changed
 
