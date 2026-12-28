@@ -119,7 +119,7 @@ docs/        an interactive page; open index.html in a browser
 
 ![Two cars detected by the 2021 MATLAB version, with number plates hidden](assets/original_2021.jpg)
 
-Made in July 2021 for EEE 312 at BUET by Monirul Islam, Fariza Siddiqua, Shuvro Chowdhury and A F M Mahfuzul Kabir. It trained a YOLOv2 detector on about 2,400 labeled car images.
+We (Monirul Islam, Fariza Siddiqua, Shuvro Chowdhury and A F M Mahfuzul Kabir) did this project in July 2021 for EEE 312 at BUET. We trained a YOLOv2 detector on about 2,400 labeled car images.
 
 The video and reference speeds come from [this dataset](https://pessoal.dainf.ct.utfpr.edu.br/rminetto/projects/vehicle-speed/), which is free for research use:
 
