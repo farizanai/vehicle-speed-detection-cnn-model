@@ -1,6 +1,6 @@
 # Vehicle speed detection from one camera
 
-**Finds vehicles with a neural network, follows each one, and measures its speed in km/h**
+**Finds vehicles with YOLO v2, follows each one, and measures its speed in km/h**
 
 ![Animation: the 2021 method and the new version measuring the same simulated traffic, then the 2021 results on 101 real cars](assets/overview.gif)
 
